@@ -1,0 +1,15 @@
+.section-header {
+  margin-bottom: 2.5rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: var(--primary-color, #1e293b);
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  color: var(--text-light, #64748b);
+  max-width: 600px;
+  line-height: 1.6;
+}

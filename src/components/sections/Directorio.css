@@ -1,0 +1,274 @@
+.directorio {
+  padding: var(--section-pad);
+  background: #F3EFE6;
+}
+
+.directorio__header {
+  margin-bottom: 2.5rem;
+}
+
+.directorio__title {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+}
+
+.directorio__subtitle {
+  color: var(--text-mid);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+/* Filters */
+.directorio__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.directorio__search-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 260px;
+}
+
+.directorio__search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold);
+}
+
+.directorio__search {
+  background: var(--white);
+  border: 1px solid var(--border);
+  color: var(--navy);
+  padding-left: 2.75rem;
+  font-size: 0.9rem;
+}
+
+.directorio__search::placeholder {
+  color: var(--text-light);
+}
+
+.directorio__search:focus {
+  border-color: var(--gold);
+  background: var(--white);
+  color: var(--navy);
+}
+
+.directorio__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.directorio__tab {
+  background: var(--white);
+  border: 1px solid rgba(201,168,76,0.3);
+  color: var(--text-mid);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.5rem 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.directorio__tab:hover {
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+.directorio__tab--active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--gold);
+}
+
+.directorio__count {
+  font-size: 0.875rem;
+  color: var(--text-mid);
+  margin-bottom: 2rem;
+}
+
+.directorio__count strong {
+  color: var(--navy);
+}
+
+/* Grid */
+.directorio__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+/* Card */
+.abogado-card {
+  background: var(--white);
+  border: 1px solid rgba(201,168,76,0.2);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: relative;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.abogado-card:hover {
+  box-shadow: 0 8px 40px rgba(13,27,42,0.12);
+  transform: translateY(-3px);
+}
+
+.abogado-card--destacado {
+  border-color: var(--gold);
+  border-width: 2px;
+}
+
+.abogado-card__badge {
+  position: absolute;
+  top: -1px;
+  right: 1.5rem;
+  background: var(--gold);
+  color: var(--navy);
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.75rem;
+}
+
+.abogado-card__top {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.abogado-card__avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--white);
+  flex-shrink: 0;
+}
+
+.abogado-card__meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.abogado-card__name {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  line-height: 1.3;
+}
+
+.abogado-card__verified {
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.abogado-card__esp {
+  font-size: 0.8rem;
+  color: var(--text-mid);
+  margin-top: 0.3rem;
+}
+
+.abogado-card__location {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  color: var(--text-light);
+  margin-top: 0.4rem;
+}
+
+.abogado-card__bio {
+  font-size: 0.875rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.abogado-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(201,168,76,0.15);
+  padding-top: 1rem;
+}
+
+.abogado-card__stats {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.abogado-card__casos {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.abogado-card__btn {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--navy);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.abogado-card__btn:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--gold);
+}
+
+/* Disclaimer */
+.directorio__disclaimer {
+  border-top: 1px solid rgba(201,168,76,0.2);
+  padding-top: 1.5rem;
+  font-size: 0.78rem;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+@media (max-width: 640px) {
+  .directorio__grid {
+    grid-template-columns: 1fr;
+  }
+}

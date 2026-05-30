@@ -1,0 +1,110 @@
+.areas {
+  padding: var(--section-pad);
+  background: var(--cream);
+}
+
+.areas__header {
+  margin-bottom: 3.5rem;
+}
+
+.areas__title {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: var(--navy);
+  margin-bottom: 1rem;
+}
+
+.areas__subtitle {
+  color: var(--text-mid);
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+/* Grid */
+.areas__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1px;
+  background: rgba(201,168,76,0.15);
+  border: 1px solid rgba(201,168,76,0.15);
+}
+
+.areas__card {
+  background: var(--cream);
+  border: none;
+  text-align: left;
+  padding: 1.75rem 1.5rem;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.areas__card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.areas__card:hover,
+.areas__card--active {
+  background: var(--navy);
+}
+
+.areas__card:hover .areas__card-name,
+.areas__card--active .areas__card-name {
+  color: var(--gold);
+}
+
+.areas__card:hover .areas__card-sub,
+.areas__card--active .areas__card-sub {
+  color: rgba(255,255,255,0.6);
+}
+
+.areas__card:hover::after,
+.areas__card--active::after {
+  transform: scaleX(1);
+}
+
+.areas__card-emoji {
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.areas__card-name {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+  transition: color 0.25s;
+}
+
+.areas__card-sub {
+  font-size: 0.775rem;
+  color: var(--text-light);
+  line-height: 1.55;
+  transition: color 0.25s;
+}
+
+.areas__disclaimer {
+  margin-top: 2rem;
+  font-size: 0.78rem;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .areas__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

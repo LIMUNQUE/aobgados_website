@@ -1,0 +1,133 @@
+.values {
+  position: relative;
+  padding: var(--section-pad);
+  background: var(--navy);
+  overflow: hidden;
+}
+
+.values__bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.values__header {
+  text-align: center;
+  margin-bottom: 4rem;
+  position: relative;
+  z-index: 1;
+}
+
+.values__title {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  color: var(--white);
+  margin-top: 1rem;
+}
+
+/* Grid */
+.values__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+  position: relative;
+  z-index: 1;
+}
+
+.values__card {
+  padding: 2.5rem 2rem;
+  border: 1px solid var(--border);
+  position: relative;
+  transition: border-color 0.3s, transform 0.3s;
+  background: rgba(255,255,255,0.02);
+}
+
+.values__card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.values__card-num {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  font-weight: 700;
+  color: rgba(201,168,76,0.12);
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.values__card-icon {
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+
+.values__card-title {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.85rem;
+}
+
+.values__card-desc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.7;
+}
+
+/* Mission & Vision */
+.values__mv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border: 1px solid var(--border);
+  position: relative;
+  z-index: 1;
+}
+
+.values__mv-item {
+  padding: 2.5rem;
+}
+
+.values__mv-item:first-child {
+  border-right: 1px solid var(--border);
+}
+
+.values__mv-label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.values__mv-text {
+  color: rgba(255,255,255,0.65);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .values__grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .values__mv {
+    grid-template-columns: 1fr;
+  }
+
+  .values__mv-item:first-child {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
